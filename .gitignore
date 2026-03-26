@@ -105,3 +105,7 @@ secrets.txt
 # Documentation we want to keep (DO NOT IGNORE)
 # README.md
 # *.md files are now tracked for important documentation
+
+*.json
+!package.json
+!package-lock.json

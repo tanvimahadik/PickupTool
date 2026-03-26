@@ -1,0 +1,432 @@
+/* PricingPage.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f0e6ff;  /* Light lavender background for body */
+}
+
+.pricing-container {
+  min-height: 100vh;
+  padding: 2.5rem 1rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  background-color: #f8f4ff;  /* Slightly lighter lavender for container */
+}
+
+/* Header Styles */
+.pricing-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.pricing-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2d1b4e;  /* Darker purple for better contrast */
+  letter-spacing: -0.025em;
+  margin-bottom: 0.75rem;
+}
+
+.pricing-subtitle {
+  font-size: 1.125rem;
+  color: #5e4b7a;  /* Medium purple-gray */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.education-badge {
+  background-color: #7e22ce;  /* Dark purple */
+  color: white;  /* White text for contrast */
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  text-transform: uppercase;
+}
+
+/* Toggle Styles */
+.toggle-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2rem;
+  gap: 1rem;
+}
+
+.toggle-label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #6b5b83;  /* Lavender-gray */
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.toggle-label.active {
+  color: #4c1d95;  /* Deep purple */
+  font-weight: 600;
+}
+
+.save-badge {
+  color: #4c1d95;  /* Deep purple */
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-left: 0.5rem;
+  background: #e9d5ff;  /* Light purple */
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+}
+
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 3.5rem;
+  height: 2rem;
+  background-color: #d8c9ff;  /* Light lavender */
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.toggle-switch:has(.yearly) {
+  background-color: #7e22ce;  /* Purple when yearly selected */
+}
+
+.toggle-slider {
+  position: absolute;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: white;
+  border-radius: 9999px;
+  box-shadow: 0 2px 4px rgba(126, 34, 206, 0.2);
+  transition: transform 0.3s ease;
+  top: 0.25rem;
+}
+
+.toggle-slider.monthly {
+  transform: translateX(0.25rem);
+}
+
+.toggle-slider.yearly {
+  transform: translateX(1.75rem);
+}
+
+/* Cards Grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cards-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Pricing Card */
+.pricing-card {
+  background-color: white;
+  border-radius: 1rem;
+  border: 1px solid #e9d5ff;  /* Light purple border */
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: all 0.2s ease;
+  height: 100%;
+  box-shadow: 0 4px 6px -1px rgba(126, 34, 206, 0.1);
+}
+
+.pricing-card:hover {
+  box-shadow: 0 10px 25px -5px rgba(126, 34, 206, 0.2);
+  transform: translateY(-2px);
+  border-color: #7e22ce;
+}
+
+.popular-card {
+  border-width: 2px;
+  border-color: #7e22ce !important;
+  box-shadow: 0 8px 20px -5px rgba(126, 34, 206, 0.25);
+  background: linear-gradient(to bottom, white, #faf5ff);  /* Very light lavender gradient */
+}
+
+.popular-badge {
+  position: absolute;
+  top: -0.75rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #7e22ce;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  white-space: nowrap;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 4px rgba(126, 34, 206, 0.3);
+}
+
+/* Card Header */
+.card-header {
+  margin-bottom: 1.25rem;
+}
+
+.plan-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2d1b4e;  /* Deep purple */
+  margin-bottom: 0.5rem;
+}
+
+.plan-description {
+  color: #6b5b83;  /* Lavender-gray */
+  font-size: 0.875rem;
+  line-height: 1.375rem;
+}
+
+/* Price Container */
+.price-container {
+  margin-bottom: 1.25rem;
+  min-height: 3.5rem;
+}
+
+.price {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #2d1b4e;  /* Deep purple */
+}
+
+.period {
+  color: #8a7aa3;  /* Light purple-gray */
+  font-size: 0.875rem;
+  margin-left: 0.25rem;
+}
+
+.price-placeholder {
+  height: 2.5rem;
+}
+
+/* Button Container */
+.button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.primary-button {
+  width: 100%;
+  background-color: white;
+  color: #4c1d95;  /* Deep purple */
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e9d5ff;  /* Light purple border */
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.875rem;
+}
+
+.primary-button:hover {
+  background-color: #faf5ff;  /* Very light lavender */
+  border-color: #7e22ce;
+}
+
+.primary-button.popular-btn {
+  background-color: #7e22ce;
+  color: white;
+  border: none;
+}
+
+.primary-button.popular-btn:hover {
+  background-color: #6b21a5;
+}
+
+.secondary-button {
+  width: 100%;
+  background-color: white;
+  color: #7e22ce;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border: 1px solid #7e22ce;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.875rem;
+}
+
+.secondary-button:hover {
+  background-color: #faf5ff;  /* Very light lavender */
+}
+
+/* Features Section */
+.features-section {
+  border-top: 1px solid #f0e6ff;  /* Light lavender border */
+  padding-top: 1.25rem;
+  flex-grow: 1;
+}
+
+.features-title {
+  font-weight: 600;
+  color: #2d1b4e;  /* Deep purple */
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  font-size: 0.875rem;
+  color: #5e4b7a;  /* Medium purple-gray */
+  line-height: 1.375rem;
+}
+
+.check-icon {
+  height: 1rem;
+  width: 1rem;
+  color: #7e22ce;
+  margin-right: 0.75rem;
+  margin-top: 0.125rem;
+  flex-shrink: 0;
+}
+
+/* New Features within card */
+.new-features {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed #e9d5ff;  /* Light purple dashed border */
+}
+
+.new-features-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #8a7aa3;  /* Light purple-gray */
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.new-features-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.new-feature-item {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+  color: #5e4b7a;  /* Medium purple-gray */
+}
+
+.star-icon {
+  color: #7e22ce;
+  margin-right: 0.75rem;
+  font-size: 0.875rem;
+}
+
+/* Global Footer */
+.global-footer {
+  margin-top: 3rem;
+  border-top: 1px solid #e9d5ff;  /* Light purple border */
+  padding-top: 2rem;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.global-footer-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2d1b4e;  /* Deep purple */
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.global-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.global-feature-tag {
+  background-color: #f0e6ff;  /* Light lavender */
+  padding: 0.375rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  color: #4c1d95;  /* Deep purple */
+  transition: all 0.2s ease;
+  border: 1px solid #e9d5ff;  /* Light purple border */
+}
+
+.global-feature-tag:hover {
+  background-color: #e9d5ff;  /* Slightly darker lavender */
+  border-color: #7e22ce;
+  transform: translateY(-1px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .pricing-title {
+    font-size: 2rem;
+  }
+  
+  .pricing-subtitle {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .toggle-container {
+    flex-wrap: wrap;
+  }
+  
+  .save-badge {
+    display: block;
+    margin-left: 0;
+    margin-top: 0.25rem;
+  }
+  
+  .global-features {
+    flex-direction: column;
+  }
+  
+  .global-feature-tag {
+    text-align: center;
+  }
+}
