@@ -1,0 +1,107 @@
+# Root-level .gitignore for the entire project
+
+# Environment files (CRITICAL - NEVER COMMIT)
+.env
+.env.*
+*/**.env
+*/**.env.*
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Python
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+users.db
+**/users.db
+
+# Generated reports and analysis files
+*.pdf
+**/*.pdf
+**/professional_reports/*.pdf
+**/accuracy_reports/*.pdf
+**/grammar_reports/*.txt
+
+# Media and upload files
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+**/uploads/
+**/media/
+**/temp_videos/
+**/temp_audio/
+**/temp_charts/
+**/temp_grammar_audio/
+
+# ML models and weights
+*.h5
+*.pt
+*.pkl
+**/models/
+model.h5
+
+# Session and cache files
+**/sessions/*.json
+**/cache/
+*.log
+logs/
+
+# Build outputs
+build/
+dist/
+.next/
+**/build/
+**/dist/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.zip
+*.tar.gz
+
+# Analysis data (large JSON files)
+**/analysis_data/*.json
+
+# API keys and sensitive config (double-check)
+**/config/secrets.js
+**/config/keys.js
+api_keys.txt
+secrets.txt
+
+# Documentation we want to keep (DO NOT IGNORE)
+# README.md
+# *.md files are now tracked for important documentation
